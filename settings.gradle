@@ -1,0 +1,2 @@
+rootProject.name = 'pacmanGame'
+include 'core', 'server', 'client'

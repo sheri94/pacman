@@ -1,0 +1,131 @@
+
+PacMan.png
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pacman
+  rotate: false
+  xy: 1, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 0
+pacman
+  rotate: false
+  xy: 1, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 1
+pacman
+  rotate: false
+  xy: 1, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 7
+pacman
+  rotate: false
+  xy: 203, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 2
+pacman
+  rotate: false
+  xy: 203, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 6
+pacman
+  rotate: false
+  xy: 203, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 3
+pacman
+  rotate: false
+  xy: 203, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 5
+pacman
+  rotate: false
+  xy: 405, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 4
+pacman_peace
+  rotate: false
+  xy: 405, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 0
+pacman_peace
+  rotate: false
+  xy: 607, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 1
+pacman_peace
+  rotate: false
+  xy: 607, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 7
+pacman_peace
+  rotate: false
+  xy: 607, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 2
+pacman_peace
+  rotate: false
+  xy: 607, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 6
+pacman_peace
+  rotate: false
+  xy: 809, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 3
+pacman_peace
+  rotate: false
+  xy: 809, 272
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 5
+pacman_peace
+  rotate: false
+  xy: 809, 70
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: 4
+block
+  rotate: false
+  xy: 1, 34
+  size: 40, 34
+  orig: 40, 34
+  offset: 0, 0
+  index: -1
+bullet
+  rotate: false
+  xy: 1, 1
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
